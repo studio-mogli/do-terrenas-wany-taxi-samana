@@ -1,0 +1,1056 @@
+<!--
+==========================================================================
+  Engineered by Studio Mogli — https://studiomogli.com
+  Project: Taxi Samaná Las Terrenas (do-terrenas-wany-taxi-samana)
+==========================================================================
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Studio Mogli" />
+  <meta name="generator" content="Studio Mogli" />
+  <meta name="theme-color" content="#13382C" />
+  <title>Taxi Samaná Las Terrenas | Traslados Privados de Aeropuerto y Flota 24/7</title>
+  <meta
+    name="description"
+    content="Taxi Samaná Las Terrenas (4.7★ en Google). Traslados privados 24/7 desde los aeropuertos AZS, SDQ y PUJ hacia Las Terrenas. Minivans VIP, vans ejecutivas, minibuses y autobuses turísticos."
+  />
+
+  <!-- Typography: Bricolage Grotesque + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Modular Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- ======================================================================
+       BLOCK 01: Sticky Daylight Navigation Header
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Taxi Samaná Las Terrenas">
+        <span class="brand-kicker">TAXI SAMANÁ</span>
+        <span class="brand-title">Las Terrenas</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#routes" data-i18n="nav_routes">Aeropuertos</a>
+        <a href="#fleet" data-i18n="nav_fleet">Flota</a>
+        <a href="#local" data-i18n="nav_local">Península</a>
+        <a href="#reviews" data-i18n="nav_reviews">Reseñas (4.7★)</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Modular Language Switcher (Auto-hides buttons for missing lang-*.js files) -->
+        <div id="lang-switcher" class="lang-switcher" role="group" aria-label="Language switcher">
+          <button
+            type="button"
+            id="btn-lang-es"
+            data-lang-btn="es"
+            onclick="StudioMogli.setLanguage('es', true)"
+            aria-pressed="true"
+            class="lang-btn is-active"
+          >ES</button>
+          <button
+            type="button"
+            id="btn-lang-en"
+            data-lang-btn="en"
+            onclick="StudioMogli.setLanguage('en', true)"
+            aria-pressed="false"
+            class="lang-btn"
+          >EN</button>
+        </div>
+
+        <!-- Direct WhatsApp CTA -->
+        <a
+          href="https://wa.me/18092036205"
+          data-wa-type="general"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="WhatsApp"
+          class="btn btn-whatsapp btn-header-wa"
+        >
+          <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/>
+          </svg>
+          <span class="header-wa-label" data-i18n="nav_whatsapp">WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         BLOCK 02: Sunlit Limestone Hero & Deep Palm Forest Quick-Quote Card
+         ====================================================================== -->
+    <section id="top" class="hero-section">
+      <div class="container hero-grid">
+        <!-- Editorial Left Column -->
+        <div class="hero-copy">
+          <a
+            href="https://www.google.com/maps/place/?q=place_id:ChIJKx02ls_jro4RNQV6AjobuYM"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="trust-pill"
+          >
+            <span class="star-cluster" aria-hidden="true">★★★★★</span>
+            <span data-i18n="hero_trust_pill">4.7 / 5.0 · 12 Reseñas en Google ↗</span>
+          </a>
+
+          <h1 class="hero-headline" data-i18n="hero_headline">
+            Traslados Privados y Flota Grupal en <span class="text-accent">Las Terrenas</span>.
+          </h1>
+
+          <p class="hero-subheadline" data-i18n="hero_subheadline">
+            Servicio directo 24/7 con aire acondicionado desde los aeropuertos AZS, SDQ y PUJ hacia hoteles, villas y playas de toda la Península de Samaná.
+          </p>
+
+          <div class="hero-perks">
+            <span class="perk-chip">
+              <span class="perk-dot" aria-hidden="true"></span>
+              <span data-i18n="hero_perk_1">Abierto 24/7</span>
+            </span>
+            <span class="perk-chip">
+              <span class="perk-dot" aria-hidden="true"></span>
+              <span data-i18n="hero_perk_2">Minivans hasta Autobuses</span>
+            </span>
+            <span class="perk-chip">
+              <span class="perk-dot" aria-hidden="true"></span>
+              <span data-i18n="hero_perk_3">WhatsApp en Español e Inglés</span>
+            </span>
+          </div>
+
+          <!-- Real-Photo Visual Proof Collage -->
+          <div class="hero-media-grid">
+            <figure class="hero-photo hero-photo-main media-protected" data-media-guard>
+              <img
+                src="trip.jpg"
+                alt="Traslado privado de pasajeros en Las Terrenas, Samaná"
+                draggable="false"
+                onerror="StudioMogli.handleImgError(this)"
+              />
+              <figcaption class="photo-tag" data-i18n="hero_photo_tag_1">Traslados Privados en Ruta</figcaption>
+            </figure>
+
+            <figure class="hero-photo hero-photo-side media-protected" data-media-guard>
+              <img
+                src="fleet.jpg"
+                alt="Flota de vehículos privados Taxi Samaná Las Terrenas"
+                draggable="false"
+                onerror="StudioMogli.handleImgError(this)"
+              />
+              <figcaption class="photo-tag" data-i18n="hero_photo_tag_2">Flota Propia Disponible</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Deep Palm Forest Quick-Quote Card -->
+        <aside class="hero-quote-wrap">
+          <div class="quote-card">
+            <div class="quote-card-head">
+              <div>
+                <p class="quote-eyebrow" data-i18n="quote_eyebrow">Cotización Directa</p>
+                <h2 class="quote-title" data-i18n="quote_title">Coordina Tu Traslado</h2>
+              </div>
+              <span class="live-badge">
+                <span class="live-dot" aria-hidden="true"></span>
+                <span data-i18n="quote_online">24/7 Directo</span>
+              </span>
+            </div>
+
+            <form id="quick-quote-form" class="quote-form">
+              <!-- Route Trigger -->
+              <div class="field-group">
+                <span class="field-label" id="label-route" data-i18n="quote_route_label">Selecciona Tu Ruta</span>
+                <button
+                  type="button"
+                  id="trigger-route"
+                  aria-haspopup="dialog"
+                  aria-expanded="false"
+                  aria-controls="sm-route-sheet"
+                  aria-labelledby="label-route trigger-route"
+                  onclick="StudioMogli.openPicker('route')"
+                  class="picker-trigger"
+                >
+                  <span class="picker-trigger-main">
+                    <span id="route-display-code" class="route-code-pill">AZS</span>
+                    <span id="route-display-text" class="picker-trigger-value">Samaná El Catey (AZS)</span>
+                  </span>
+                  <svg class="picker-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/>
+                  </svg>
+                </button>
+              </div>
+
+              <!-- Passengers & Date Triggers -->
+              <div class="field-row-2">
+                <div class="field-group">
+                  <span class="field-label" id="label-pax" data-i18n="quote_pax_label">Pasajeros</span>
+                  <button
+                    type="button"
+                    id="trigger-pax"
+                    aria-haspopup="dialog"
+                    aria-expanded="false"
+                    aria-controls="sm-pax-sheet"
+                    aria-labelledby="label-pax trigger-pax"
+                    onclick="StudioMogli.openPicker('pax')"
+                    class="picker-trigger"
+                  >
+                    <span id="pax-display-text" class="picker-trigger-value">1–5 Pasajeros</span>
+                    <svg class="picker-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="field-group">
+                  <span class="field-label" id="label-date" data-i18n="quote_date_label">Fecha (Opcional)</span>
+                  <button
+                    type="button"
+                    id="trigger-date"
+                    aria-haspopup="dialog"
+                    aria-expanded="false"
+                    aria-controls="sm-date-sheet"
+                    aria-labelledby="label-date trigger-date"
+                    onclick="StudioMogli.openPicker('date')"
+                    class="picker-trigger"
+                  >
+                    <span id="date-display-text" class="picker-trigger-value is-placeholder">Elegir fecha</span>
+                    <svg class="picker-cal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Primary Submit CTA -->
+              <button type="submit" class="btn btn-whatsapp btn-block btn-quote-submit">
+                <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/>
+                </svg>
+                <span data-i18n="quote_cta">Cotizar Ahora por WhatsApp</span>
+              </button>
+
+              <p class="quote-footnote" data-i18n="quote_note">Respuesta directa sin intermediarios ni comisiones</p>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         BLOCK 03: Verified 4-Pill Trust Strip
+         ====================================================================== -->
+    <section class="trust-strip-section" aria-label="Highlights">
+      <div class="container trust-grid">
+        <a
+          href="https://www.google.com/maps/place/?q=place_id:ChIJKx02ls_jro4RNQV6AjobuYM"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="trust-card trust-card-link reveal"
+        >
+          <div class="trust-icon trust-icon-star" aria-hidden="true">★</div>
+          <div>
+            <h2 class="trust-card-title" data-i18n="trust_1_title">4.7 ★ en Google Maps</h2>
+            <p class="trust-card-desc" data-i18n="trust_1_desc">12 valoraciones verificadas en Las Terrenas.</p>
+          </div>
+        </a>
+
+        <div class="trust-card reveal">
+          <div class="trust-icon trust-icon-forest" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="trust-card-title" data-i18n="trust_2_title">Servicio 24 Horas</h2>
+            <p class="trust-card-desc" data-i18n="trust_2_desc">Traslados programados de día y madrugada.</p>
+          </div>
+        </div>
+
+        <div class="trust-card reveal">
+          <div class="trust-icon trust-icon-accent" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="trust-card-title" data-i18n="trust_3_title">Flota para Todo Grupo</h2>
+            <p class="trust-card-desc" data-i18n="trust_3_desc">Desde minivans privadas hasta autobuses de excursión.</p>
+          </div>
+        </div>
+
+        <div class="trust-card reveal">
+          <div class="trust-icon trust-icon-wa" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 9.75a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375m-13.5 3.01c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.184-4.183a1.14 1.14 0 01.778-.332 48.294 48.294 0 005.83-.498c1.585-.233 2.708-1.626 2.708-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="trust-card-title" data-i18n="trust_4_title">Despacho Directo EN / ES</h2>
+            <p class="trust-card-desc" data-i18n="trust_4_desc">Reserva directa por WhatsApp sin formularios.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         BLOCK 04: Direct Airport Transfer Corridors
+         ====================================================================== -->
+    <section id="routes" class="section-block">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow" data-i18n="routes_eyebrow">Rutas de Aeropuerto</p>
+          <h2 class="section-title" data-i18n="routes_title">Llegadas Directas a Las Terrenas</h2>
+          <p class="section-subtitle" data-i18n="routes_subtitle">
+            Evita esperas innecesarias y transportes compartidos. Viaja puerta a puerta en un vehículo privado con aire acondicionado reservado solo para ti o tu grupo.
+          </p>
+        </div>
+
+        <div class="routes-grid">
+          <!-- Route 1: AZS -->
+          <article class="route-card reveal">
+            <div>
+              <div class="route-meta-row">
+                <span class="route-code-badge">AZS ↔ LT</span>
+                <span class="route-time-pill" data-i18n="route_azs_time">~35–45 min</span>
+              </div>
+              <h3 class="route-title" data-i18n="route_azs_title">Aeropuerto Samaná El Catey (AZS) ↔ Las Terrenas</h3>
+              <p class="route-desc" data-i18n="route_azs_desc">
+                El aeropuerto más cercano a la península. Traslado rápido y directo hacia tu hotel, villa o apartamento en Las Terrenas.
+              </p>
+              <div class="route-tags">
+                <span class="mini-tag" data-i18n="badge_private">✓ Privado</span>
+                <span class="mini-tag" data-i18n="badge_ac">✓ A/C Frío</span>
+                <span class="mini-tag" data-i18n="badge_door">✓ Puerta a Puerta</span>
+              </div>
+            </div>
+            <a
+              href="https://wa.me/18092036205"
+              data-wa-type="route"
+              data-wa-key="azs"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-block"
+            >
+              <span data-i18n="route_cta">Consultar Tarifa por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Route 2: SDQ (Featured) -->
+          <article class="route-card route-card-featured reveal">
+            <span class="featured-ribbon" data-i18n="route_popular_tag">Más Solicitada</span>
+            <div>
+              <div class="route-meta-row">
+                <span class="route-code-badge">SDQ ↔ LT</span>
+                <span class="route-time-pill" data-i18n="route_sdq_time">~2 – 2.5 hrs</span>
+              </div>
+              <h3 class="route-title" data-i18n="route_sdq_title">Santo Domingo Las Américas (SDQ) ↔ Las Terrenas</h3>
+              <p class="route-desc" data-i18n="route_sdq_desc">
+                Conexión directa por el Bulevar Turístico del Atlántico con comodidad de carretera para parejas, familias y grupos.
+              </p>
+              <div class="route-tags">
+                <span class="mini-tag" data-i18n="badge_private">✓ Privado</span>
+                <span class="mini-tag" data-i18n="badge_ac">✓ A/C Frío</span>
+                <span class="mini-tag" data-i18n="badge_door">✓ Puerta a Puerta</span>
+              </div>
+            </div>
+            <a
+              href="https://wa.me/18092036205"
+              data-wa-type="route"
+              data-wa-key="sdq"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-block"
+            >
+              <span data-i18n="route_cta">Consultar Tarifa por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Route 3: PUJ -->
+          <article class="route-card reveal">
+            <div>
+              <div class="route-meta-row">
+                <span class="route-code-badge">PUJ ↔ LT</span>
+                <span class="route-time-pill" data-i18n="route_puj_time">~3.5 – 4 hrs</span>
+              </div>
+              <h3 class="route-title" data-i18n="route_puj_title">Punta Cana Internacional (PUJ) ↔ Las Terrenas</h3>
+              <p class="route-desc" data-i18n="route_puj_desc">
+                Traslado privado de larga distancia con amplio espacio para equipaje y manejo seguro de extremo a extremo.
+              </p>
+              <div class="route-tags">
+                <span class="mini-tag" data-i18n="badge_private">✓ Privado</span>
+                <span class="mini-tag" data-i18n="badge_ac">✓ A/C Frío</span>
+                <span class="mini-tag" data-i18n="badge_door">✓ Puerta a Puerta</span>
+              </div>
+            </div>
+            <a
+              href="https://wa.me/18092036205"
+              data-wa-type="route"
+              data-wa-key="puj"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-block"
+            >
+              <span data-i18n="route_cta">Consultar Tarifa por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         BLOCK 05: Multi-Tier Fleet Showcase & Inside-the-Cabin Proof
+         ====================================================================== -->
+    <section id="fleet" class="section-block section-surface">
+      <div class="container">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <p class="section-eyebrow" data-i18n="fleet_eyebrow">Nuestra Flota Real</p>
+            <h2 class="section-title" data-i18n="fleet_title">El Vehículo Exacto para el Tamaño de Tu Grupo</h2>
+            <p class="section-subtitle" data-i18n="fleet_subtitle">
+              Unidades limpias con aire acondicionado potente para viajes en pareja, familias con maletas, bodas y excursiones corporativas.
+            </p>
+          </div>
+          <span class="section-pill" data-i18n="fleet_badge">A/C Frío · Espacio de Equipaje</span>
+        </div>
+
+        <div class="fleet-grid">
+          <!-- Vehicle 1: Private VIP Minivan -->
+          <article class="fleet-card reveal">
+            <div class="fleet-media media-protected" data-media-guard>
+              <img
+                src="car-1.jpg"
+                alt="Minivan VIP Privada Taxi Samaná Las Terrenas"
+                loading="lazy"
+                draggable="false"
+                onerror="StudioMogli.handleImgError(this)"
+              />
+              <span class="fleet-pax-pill" data-i18n="v1_pax_badge">1–5 Pax</span>
+            </div>
+            <div class="fleet-body">
+              <div>
+                <p class="fleet-kicker" data-i18n="v1_kicker">Minivan Ejecutiva</p>
+                <h3 class="fleet-title" data-i18n="v1_title">Minivan VIP Privada</h3>
+                <p class="fleet-desc" data-i18n="v1_desc">
+                  Ideal para parejas, familias pequeñas y traslados de aeropuerto con comodidad silenciosa y maletero amplio.
+                </p>
+                <div class="fleet-specs">
+                  <span class="spec-chip" data-i18n="v1_spec_pax">👤 1–5 Pax</span>
+                  <span class="spec-chip" data-i18n="v1_spec_bags">🧳 Equipaje Familiar</span>
+                  <span class="spec-chip" data-i18n="spec_ac">❄️ A/C Frío</span>
+                </div>
+              </div>
+              <a
+                href="https://wa.me/18092036205"
+                data-wa-type="fleet"
+                data-wa-key="v1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp btn-block"
+              >
+                <span data-i18n="fleet_cta">Reservar Este Vehículo</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Vehicle 2: Passenger Van -->
+          <article class="fleet-card reveal">
+            <div class="fleet-media media-protected" data-media-guard>
+              <img
+                src="car-open.jpg"
+                alt="Van de Pasajeros en Las Terrenas"
+                loading="lazy"
+                draggable="false"
+                onerror="StudioMogli.handleImgError(this)"
+              />
+              <span class="fleet-pax-pill" data-i18n="v2_pax_badge">5–9 Pax</span>
+            </div>
+            <div class="fleet-body">
+              <div>
+                <p class="fleet-kicker" data-i18n="v2_kicker">Van de Pasajeros</p>
+                <h3 class="fleet-title" data-i18n="v2_title">Van Ejecutiva para Grupos</h3>
+                <p class="fleet-desc" data-i18n="v2_desc">
+                  Acceso lateral cómodo y cabina espaciosa para grupos medianos, familias numerosas o equipaje extra de playa.
+                </p>
+                <div class="fleet-specs">
+                  <span class="spec-chip" data-i18n="v2_spec_pax">👤 5–9 Pax</span>
+                  <span class="spec-chip" data-i18n="v2_spec_bags">🧳 Amplia Carga</span>
+                  <span class="spec-chip" data-i18n="spec_ac">❄️ A/C Frío</span>
+                </div>
+              </div>
+              <a
+                href="https://wa.me/18092036205"
+                data-wa-type="fleet"
+                data-wa-key="v2"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp btn-block"
+              >
+                <span data-i18n="fleet_cta">Reservar Este Vehículo</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Vehicle 3: Group Minibus / Coaster -->
+          <article class="fleet-card reveal">
+            <div class="fleet-media media-protected" data-media-guard>
+              <img
+                src="bus-ext.jpg"
+                alt="Minibús / Coaster para grupos en Samaná"
+                loading="lazy"
+                draggable="false"
+                onerror="StudioMogli.handleImgError(this)"
+              />
+              <span class="fleet-pax-pill" data-i18n="v3_pax_badge">10–24 Pax</span>
+            </div>
+            <div class="fleet-body">
+              <div>
+                <p class="fleet-kicker" data-i18n="v3_kicker">Minibús Grupal</p>
+                <h3 class="fleet-title" data-i18n="v3_title">Minibús / Coaster Privado</h3>
+                <p class="fleet-desc" data-i18n="v3_desc">
+                  Perfecto para bodas, retiros y grupos de amigos que prefieren moverse juntos en una sola unidad privada.
+                </p>
+                <div class="fleet-specs">
+                  <span class="spec-chip" data-i18n="v3_spec_pax">👤 10–24 Pax</span>
+                  <span class="spec-chip" data-i18n="v3_spec_bags">🧳 Equipaje Grupal</span>
+                  <span class="spec-chip" data-i18n="spec_ac">❄️ A/C Frío</span>
+                </div>
+              </div>
+              <a
+                href="https://wa.me/18092036205"
+                data-wa-type="fleet"
+                data-wa-key="v3"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp btn-block"
+              >
+                <span data-i18n="fleet_cta">Reservar Este Vehículo</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Vehicle 4: Full-Size Tour Coach -->
+          <article class="fleet-card reveal">
+            <div class="fleet-media media-protected" data-media-guard>
+              <img
+                src="bus=ext-2.jpg"
+                alt="Autobús Turístico de Gran Capacidad en República Dominicana"
+                loading="lazy"
+                draggable="false"
+                onerror="StudioMogli.handleImgError(this)"
+              />
+              <span class="fleet-pax-pill" data-i18n="v4_pax_badge">25–50+ Pax</span>
+            </div>
+            <div class="fleet-body">
+              <div>
+                <p class="fleet-kicker" data-i18n="v4_kicker">Autobús Turístico</p>
+                <h3 class="fleet-title" data-i18n="v4_title">Autobús Privado de Excursión</h3>
+                <p class="fleet-desc" data-i18n="v4_desc">
+                  Unidad de gran capacidad para eventos corporativos, grupos grandes de bodas y excursiones organizadas.
+                </p>
+                <div class="fleet-specs">
+                  <span class="spec-chip" data-i18n="v4_spec_pax">👤 25–50+ Pax</span>
+                  <span class="spec-chip" data-i18n="v4_spec_bags">🧳 Bodega Inferior</span>
+                  <span class="spec-chip" data-i18n="spec_ac">❄️ A/C Frío</span>
+                </div>
+              </div>
+              <a
+                href="https://wa.me/18092036205"
+                data-wa-type="fleet"
+                data-wa-key="v4"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp btn-block"
+              >
+                <span data-i18n="fleet_cta">Reservar Este Vehículo</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Inside-the-Cabin Proof Strip -->
+        <div class="cabin-strip reveal">
+          <div class="cabin-strip-head">
+            <p class="section-eyebrow" data-i18n="cabin_eyebrow">Comodidad Interior</p>
+            <h3 class="cabin-strip-title" data-i18n="cabin_title">Cabinas Limpias, Asientos Cómodos y Espacio Real</h3>
+          </div>
+          <div class="cabin-grid">
+            <figure class="cabin-card media-protected" data-media-guard>
+              <img
+                src="car-int-2.jpg"
+                alt="Interior con asientos de piel en van de pasajeros"
+                loading="lazy"
+                draggable="false"
+                onerror="StudioMogli.handleImgError(this)"
+              />
+              <figcaption class="cabin-caption" data-i18n="cabin_cap_1">Interior amplio con asientos cómodos en Van</figcaption>
+            </figure>
+            <figure class="cabin-card media-protected" data-media-guard>
+              <img
+                src="bus-int.jpg"
+                alt="Interior de autobús turístico reclinable"
+                loading="lazy"
+                draggable="false"
+                onerror="StudioMogli.handleImgError(this)"
+              />
+              <figcaption class="cabin-caption" data-i18n="cabin_cap_2">Asientos reclinables y pasillo climatizado en Autobús</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         BLOCK 06: Local Samaná Peninsula Rides + 3-Step Booking Card
+         ====================================================================== -->
+    <section id="local" class="section-block">
+      <div class="container local-grid">
+        <div class="reveal">
+          <p class="section-eyebrow" data-i18n="local_eyebrow">Más Allá del Aeropuerto</p>
+          <h2 class="section-title" data-i18n="local_title">Traslados Locales y Península de Samaná</h2>
+          <p class="section-subtitle" data-i18n="local_subtitle">
+            ¿Necesitas transporte hacia playas, restaurantes, hoteles o paseos por la zona? Toca cualquier destino para escribir directo por WhatsApp.
+          </p>
+
+          <div class="destination-pills">
+            <a href="https://wa.me/18092036205" data-wa-type="local" data-wa-dest="Las Terrenas" target="_blank" rel="noopener noreferrer" class="dest-pill">
+              <span class="dest-dot" aria-hidden="true"></span>Las Terrenas
+            </a>
+            <a href="https://wa.me/18092036205" data-wa-type="local" data-wa-dest="Playa Cosón" target="_blank" rel="noopener noreferrer" class="dest-pill">
+              <span class="dest-dot" aria-hidden="true"></span>Playa Cosón
+            </a>
+            <a href="https://wa.me/18092036205" data-wa-type="local" data-wa-dest="Playa Bonita" target="_blank" rel="noopener noreferrer" class="dest-pill">
+              <span class="dest-dot" aria-hidden="true"></span>Playa Bonita
+            </a>
+            <a href="https://wa.me/18092036205" data-wa-type="local" data-wa-dest="El Portillo" target="_blank" rel="noopener noreferrer" class="dest-pill">
+              <span class="dest-dot" aria-hidden="true"></span>El Portillo
+            </a>
+            <a href="https://wa.me/18092036205" data-wa-type="local" data-wa-dest="El Limón" target="_blank" rel="noopener noreferrer" class="dest-pill">
+              <span class="dest-dot" aria-hidden="true"></span>El Limón
+            </a>
+            <a href="https://wa.me/18092036205" data-wa-type="local" data-wa-dest="Samaná" target="_blank" rel="noopener noreferrer" class="dest-pill">
+              <span class="dest-dot" aria-hidden="true"></span>Samaná
+            </a>
+          </div>
+
+          <div class="local-callout">
+            <div>
+              <p class="local-callout-eyebrow" data-i18n="local_callout_eyebrow">Atención Personalizada</p>
+              <h3 class="local-callout-title" data-i18n="local_callout_title">¿Tienes Otra Ruta o Evento Especial?</h3>
+              <p class="local-callout-desc" data-i18n="local_callout_desc">
+                Coordinamos traslados a medida en toda República Dominicana según la cantidad de personas y tu horario.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/18092036205"
+              data-wa-type="general"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp"
+              data-i18n="local_callout_cta"
+            >Escribir por WhatsApp →</a>
+          </div>
+        </div>
+
+        <!-- 3-Step Booking Card -->
+        <div class="steps-card reveal">
+          <p class="section-eyebrow" data-i18n="steps_eyebrow">Reserva Fácil</p>
+          <h2 class="steps-title" data-i18n="steps_title">Cómo Funciona Tu Traslado</h2>
+
+          <ol class="steps-list">
+            <li class="step-item">
+              <span class="step-num">01</span>
+              <div>
+                <h3 class="step-heading" data-i18n="step_1_title">Envía Tu Ruta por WhatsApp</h3>
+                <p class="step-desc" data-i18n="step_1_desc">
+                  Indícanos aeropuerto o punto de recogida, destino, fecha y número de pasajeros sin registros largos.
+                </p>
+              </div>
+            </li>
+
+            <li class="step-item">
+              <span class="step-num">02</span>
+              <div>
+                <h3 class="step-heading" data-i18n="step_2_title">Confirma Tarifa y Vehículo</h3>
+                <p class="step-desc" data-i18n="step_2_desc">
+                  Recibe tu precio privado claro al instante y la unidad asignada según el tamaño de tu grupo.
+                </p>
+              </div>
+            </li>
+
+            <li class="step-item">
+              <span class="step-num step-num-accent">03</span>
+              <div>
+                <h3 class="step-heading" data-i18n="step_3_title">Viaja Cómodo a Tu Destino</h3>
+                <p class="step-desc" data-i18n="step_3_desc">
+                  Tu chofer te recoge a la hora acordada en un vehículo limpio con aire acondicionado directo hasta tu destino.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+<!-- ======================================================================
+         BLOCK 07: Verified Google Maps Reviews Scorecard & Real Traveler Quotes
+         ====================================================================== -->
+    <section id="reviews" class="section-block section-surface">
+      <div class="container">
+        <div class="reviews-scorecard reveal">
+          <div class="scorecard-left">
+            <div class="scorecard-badge">
+              <span class="star-cluster" aria-hidden="true">★★★★★</span>
+              <span data-i18n="reviews_eyebrow">Perfil Verificado en Google Maps</span>
+            </div>
+            <h2 class="section-title" data-i18n="reviews_title">Calificación 4.7★ de Viajeros Reales</h2>
+            <p class="section-subtitle" data-i18n="reviews_subtitle">
+              Lo que más destacan los clientes de Taxi Samaná Las Terrenas: puntualidad, trato profesional y responsabilidad en cada traslado.
+            </p>
+            <div class="review-topic-pills">
+              <span class="review-topic-chip" data-i18n="reviews_topic_1">✓ Puntualidad (3 menciones)</span>
+              <span class="review-topic-chip" data-i18n="reviews_topic_2">✓ Google Maps Verificado</span>
+            </div>
+          </div>
+
+          <div class="scorecard-right">
+            <div class="rating-big-box">
+              <span class="rating-number">4.7</span>
+              <div class="rating-meta">
+                <span class="star-cluster" aria-label="4.7 out of 5 stars">★★★★★</span>
+                <span class="rating-count" data-i18n="reviews_count_label">12 reseñas en Google</span>
+              </div>
+            </div>
+
+            <a
+              href="https://www.google.com/maps/place/?q=place_id:ChIJKx02ls_jro4RNQV6AjobuYM"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-forest btn-block"
+            >
+              <span data-i18n="reviews_all_cta">Ver Reseñas en Google Maps ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <p class="reviews-swipe-hint" data-i18n="reviews_swipe_hint">Desliza para leer reseñas reales de Google →</p>
+
+        <div class="reviews-grid">
+          <!-- Review 1 -->
+          <article class="review-card reveal">
+            <div>
+              <div class="review-card-top">
+                <span class="star-cluster" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-tag" data-i18n="rev1_tag">Puntualidad y Trato</span>
+              </div>
+              <blockquote class="review-quote" data-i18n="rev1_text">
+                "Un servicio espectacular , puntualidad y buen trato , los mejores 😊"
+              </blockquote>
+            </div>
+            <div class="review-footer">
+              <div>
+                <p class="reviewer-name">Arianna Torres Ponce</p>
+                <p class="reviewer-source" data-i18n="rev_google_label">Reseña Verificada en Google Maps</p>
+              </div>
+              <a
+                href="https://www.google.com/maps/place/?q=place_id:ChIJKx02ls_jro4RNQV6AjobuYM"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="review-verify-link"
+                data-i18n="rev_verify"
+              >Verificar ↗</a>
+            </div>
+          </article>
+
+          <!-- Review 2 -->
+          <article class="review-card reveal">
+            <div>
+              <div class="review-card-top">
+                <span class="star-cluster" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-tag" data-i18n="rev2_tag">Servicio Profesional</span>
+              </div>
+              <blockquote class="review-quote" data-i18n="rev2_text">
+                "Servicio profesional y cortés, siempre llegue a tiempo y haga todo lo posible para atender al cliente. ¡Recomendado calurosamente!"
+              </blockquote>
+            </div>
+            <div class="review-footer">
+              <div>
+                <p class="reviewer-name">Nataly Buhadana</p>
+                <p class="reviewer-source" data-i18n="rev_google_label">Reseña Verificada en Google Maps</p>
+              </div>
+              <a
+                href="https://www.google.com/maps/place/?q=place_id:ChIJKx02ls_jro4RNQV6AjobuYM"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="review-verify-link"
+                data-i18n="rev_verify"
+              >Verificar ↗</a>
+            </div>
+          </article>
+
+          <!-- Review 3 -->
+          <article class="review-card reveal">
+            <div>
+              <div class="review-card-top">
+                <span class="star-cluster" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-tag" data-i18n="rev3_tag">Responsabilidad</span>
+              </div>
+              <blockquote class="review-quote" data-i18n="rev3_text">
+                "Muy buen servicio y sobre todos muy responsables👍🏻🤗"
+              </blockquote>
+            </div>
+            <div class="review-footer">
+              <div>
+                <p class="reviewer-name">Anais Diaz Cordero</p>
+                <p class="reviewer-source" data-i18n="rev_google_label">Reseña Verificada en Google Maps</p>
+              </div>
+              <a
+                href="https://www.google.com/maps/place/?q=place_id:ChIJKx02ls_jro4RNQV6AjobuYM"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="review-verify-link"
+                data-i18n="rev_verify"
+              >Verificar ↗</a>
+            </div>
+          </article>
+
+          <!-- Review 4 -->
+          <article class="review-card reveal">
+            <div>
+              <div class="review-card-top">
+                <span class="star-cluster" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="review-tag" data-i18n="rev4_tag">Altamente Recomendado</span>
+              </div>
+              <blockquote class="review-quote" data-i18n="rev4_text">
+                "Muy buen servicio y muy recomendable es hecho trabajo con el y es muy recomendable"
+              </blockquote>
+            </div>
+            <div class="review-footer">
+              <div>
+                <p class="reviewer-name">Enmanuel Fornerin</p>
+                <p class="reviewer-source" data-i18n="rev_google_label">Reseña Verificada en Google Maps</p>
+              </div>
+              <a
+                href="https://www.google.com/maps/place/?q=place_id:ChIJKx02ls_jro4RNQV6AjobuYM"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="review-verify-link"
+                data-i18n="rev_verify"
+              >Verificar ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       BLOCK 08: Deep Palm Forest Footer, Live Map & Studio Mogli Credit
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-info">
+          <p class="footer-kicker">TAXI SAMANÁ</p>
+          <p class="footer-brand">Las Terrenas</p>
+          <p class="footer-about" data-i18n="footer_about">
+            Traslados privados de aeropuerto, transporte local y flota grupal 24/7 en Las Terrenas, Península de Samaná, República Dominicana.
+          </p>
+
+          <ul class="footer-contact-list">
+            <li>
+              <svg class="footer-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+              </svg>
+              <span>Las Terrenas 32000, Dominican Republic</span>
+            </li>
+
+            <li>
+              <svg class="footer-icon footer-icon-wa" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2z"/>
+              </svg>
+              <a href="tel:+18092036205" class="footer-phone">+1 (809) 203-6205</a>
+            </li>
+
+            <li>
+              <svg class="footer-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              <span data-i18n="footer_hours">Abierto 24 horas · Despacho directo por WhatsApp</span>
+            </li>
+          </ul>
+
+          <a
+            href="https://wa.me/18092036205"
+            data-wa-type="general"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp footer-wa-btn"
+            data-i18n="footer_cta"
+          >Escribir por WhatsApp →</a>
+        </div>
+
+        <div class="footer-map-col">
+          <div class="map-frame-wrap">
+            <iframe
+              title="Taxi Samaná Las Terrenas Google Map"
+              src="https://maps.google.com/maps?q=Taxi%20Saman%C3%A1%20Las%20Terrenas%2C%20Las%20Terrenas%2032000%2C%20Dominican%20Republic&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              class="map-iframe"
+            ></iframe>
+          </div>
+          <div class="map-caption-bar">
+            <span data-i18n="footer_map_caption">Las Terrenas · Península de Samaná</span>
+            <a
+              href="https://www.google.com/maps/place/?q=place_id:ChIJKx02ls_jro4RNQV6AjobuYM"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="map-open-link"
+              data-i18n="footer_open_maps"
+            >Abrir Perfil en Google Maps ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright-line">
+          © <span id="year"></span> Taxi Samaná Las Terrenas. <span data-i18n="footer_rights">Todos los derechos reservados.</span>
+        </p>
+
+        <!-- Powered by Studio Mogli Clickable Footer Button (Subtle Sheen in styles.css) -->
+        <a
+          href="https://studiomogli.com/?ref=do-terrenas-wany-taxi-samana"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="sm-credit-btn"
+        >
+          <span class="sm-credit-prefix" data-i18n="credit_prefix">Powered by</span>
+          <span class="sm-credit-brand">Studio Mogli</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       BLOCK 09: Sticky Mobile Bottom WhatsApp Bar
+       ====================================================================== -->
+  <div class="mobile-sticky-bar">
+    <div class="mobile-sticky-inner">
+      <a
+        href="https://www.google.com/maps/place/?q=place_id:ChIJKx02ls_jro4RNQV6AjobuYM"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="sticky-rating"
+      >
+        <span class="sticky-score">4.7 <span class="star-single" aria-hidden="true">★</span></span>
+        <span class="sticky-count" data-i18n="sticky_reviews">(12 Reseñas)</span>
+      </a>
+
+      <a
+        href="https://wa.me/18092036205"
+        data-wa-type="general"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-whatsapp sticky-wa-btn"
+      >
+        <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/>
+        </svg>
+        <span data-i18n="sticky_cta">Reservar por WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       BLOCK 10: Root-Level Portal Picker Sheets (Route, Passengers, Calendar)
+       ====================================================================== -->
+  <div id="sm-overlay-backdrop" aria-hidden="true"></div>
+
+  <!-- Route Picker Sheet -->
+  <div id="sm-route-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title-route" class="sm-portal-sheet">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="sheet-head">
+      <div>
+        <p class="sheet-eyebrow" data-i18n="quote_eyebrow">Cotización Directa</p>
+        <h3 id="sheet-title-route" class="sheet-title" data-i18n="quote_route_label">Selecciona Tu Ruta</h3>
+      </div>
+      <button type="button" onclick="StudioMogli.closeAllPickers()" aria-label="Close" class="sheet-close-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="route-options" role="listbox" class="sheet-option-list"></div>
+  </div>
+
+  <!-- Passengers Picker Sheet -->
+  <div id="sm-pax-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title-pax" class="sm-portal-sheet">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="sheet-head">
+      <div>
+        <p class="sheet-eyebrow" data-i18n="quote_eyebrow">Cotización Directa</p>
+        <h3 id="sheet-title-pax" class="sheet-title" data-i18n="quote_pax_label">Pasajeros</h3>
+      </div>
+      <button type="button" onclick="StudioMogli.closeAllPickers()" aria-label="Close" class="sheet-close-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="pax-options" role="listbox" class="sheet-option-list"></div>
+  </div>
+
+  <!-- Calendar Picker Sheet -->
+  <div id="sm-date-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title-date" class="sm-portal-sheet">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="sheet-head">
+      <div>
+        <p class="sheet-eyebrow" data-i18n="quote_eyebrow">Cotización Directa</p>
+        <h3 id="sheet-title-date" class="sheet-title" data-i18n="quote_date_label">Fecha (Opcional)</h3>
+      </div>
+      <button type="button" onclick="StudioMogli.closeAllPickers()" aria-label="Close" class="sheet-close-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="cal-nav">
+      <button type="button" id="cal-prev" onclick="StudioMogli.changeCalendarMonth(-1)" aria-label="Previous month" class="cal-nav-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/></svg>
+      </button>
+      <span id="cal-month-label" class="cal-month-label"></span>
+      <button type="button" id="cal-next" onclick="StudioMogli.changeCalendarMonth(1)" aria-label="Next month" class="cal-nav-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+      </button>
+    </div>
+
+    <div id="cal-weekdays" class="cal-grid cal-weekdays"></div>
+    <div id="cal-days" class="cal-grid cal-days"></div>
+
+    <div class="cal-footer">
+      <button type="button" onclick="StudioMogli.clearSelectedDate()" data-i18n="cal_clear" class="cal-clear-btn">Borrar</button>
+      <button type="button" onclick="StudioMogli.selectTodayDate()" data-i18n="cal_today" class="cal-today-btn">Hoy</button>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Modular Language Packs & Core App Runtime
+       ====================================================================== -->
+  <script src="lang-es.js"></script>
+  <script src="lang-en.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
