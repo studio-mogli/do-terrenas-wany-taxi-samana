@@ -1750,24 +1750,31 @@ ul, ol {
    ========================================================================== */
 .mobile-sticky-bar {
   position: fixed;
-  inset-inline: 0;
+  left: 0;
+  right: 0;
   bottom: 0;
+  width: 100%;
+  box-sizing: border-box;
   z-index: 45;
-  background-color: rgba(19, 56, 44, 0.96);
+  background-color: rgba(19, 56, 44, 0.98);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border-top: 1px solid rgba(255, 255, 255, 0.14);
   padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
   box-shadow: 0 -10px 26px rgba(13, 39, 30, 0.24);
+  margin: 0;
+  transform: translateZ(0);
 }
 
 .mobile-sticky-inner {
+  width: 100%;
   max-width: 520px;
   margin-inline: auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
+  gap: 12px;
+  box-sizing: border-box;
 }
 
 .sticky-rating {
@@ -1784,6 +1791,7 @@ ul, ol {
   display: inline-flex;
   align-items: center;
   gap: 3px;
+  line-height: 1.1;
 }
 
 .star-single {
@@ -1793,13 +1801,16 @@ ul, ol {
 .sticky-count {
   font-size: 0.7rem;
   color: rgba(255, 255, 255, 0.74);
+  line-height: 1.2;
 }
 
 .sticky-wa-btn {
   flex: 1;
+  min-width: 0;
   padding: 11px 14px;
   border-radius: 12px;
   font-size: 0.88rem;
+  white-space: nowrap;
 }
 
 @media (min-width: 1024px) {
